@@ -66,7 +66,7 @@ namespace SanteDB.Caching.Redis
             DateFormatHandling = DateFormatHandling.IsoDateFormat,
             Formatting = Newtonsoft.Json.Formatting.None,
             NullValueHandling = NullValueHandling.Include,
-            TypeNameHandling = TypeNameHandling.All,
+            TypeNameHandling = TypeNameHandling.Auto,
             TypeNameAssemblyFormatHandling = TypeNameAssemblyFormatHandling.Full
         };
 
